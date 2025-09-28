@@ -1,0 +1,52 @@
+{
+  "name": "code-snapshot-manager",
+  "displayName": "Code Snapshot Manager",
+  "description": "Phase 0 scaffold - save/restore code snapshots (placeholder commands only)",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "code-snapshot.save_snap",
+        "title": "Save Code Snapshot",
+        "category": "Snapshot"
+      },
+      {
+        "command": "code-snapshot.list_snaps", 
+        "title": "List All Snapshots",
+        "category": "Snapshot"
+      },
+      {
+        "command": "code-snapshot.rest_snap",
+        "title": "Restore Snapshot",
+        "category": "Snapshot"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "code-snapshot.save_snap",
+        "key": "ctrl+shift+s",
+        "mac": "cmd+shift+s"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "16.x",
+    "typescript": "^4.9.4"
+  }
+}
